@@ -23,7 +23,7 @@
                 _customVariableService = new VariableService();
             }
     
-            [Fact, Trait("Category", "Browser")]
+            [Fact]
             public void CustomServiceTest()
             {
                 new DriverManager(_customBinaryService, _customVariableService).SetUpDriver(new FirefoxConfig());
