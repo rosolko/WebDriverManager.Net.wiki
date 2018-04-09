@@ -26,7 +26,7 @@
             [Fact]
             public void CustomServiceTest()
             {
-                new DriverManager(_customBinaryService, _customVariableService).SetUpDriver(new FirefoxConfig());
+                new DriverManager(_customBinaryService, _customVariableService).SetUpDriver(new ChromeConfig());
                 _webDriver = new ChromeDriver();
                 _webDriver.Navigate().GoToUrl("https://www.wikipedia.org");
                 Assert.Equal("Wikipedia", _webDriver.Title);
