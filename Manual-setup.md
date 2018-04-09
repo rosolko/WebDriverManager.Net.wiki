@@ -24,7 +24,7 @@
                 _driverName = "chromedriver.exe";
             }
     
-            [Fact, Trait("Category", "Browser")]
+            [Fact]
             public void ManualSetupTest()
             {
                 new DriverManager().SetUpDriver(_url, _binaryOutput, _driverName);
