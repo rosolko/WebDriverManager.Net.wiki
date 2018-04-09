@@ -35,8 +35,8 @@
     
             public void Dispose()
             {
-                    _webDriver.Close();
-                    _webDriver.Quit();
+                _webDriver.Close();
+                _webDriver.Quit();
             }
         }
     }
